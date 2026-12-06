@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy — Block Bloom</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Block Bloom</p>
+    <h1>Privacy policy</h1>
+    <p class="lede">Effective date: 2 December 2026. Applies to the ad-free advertising configuration (<code>AdMode.Disabled</code>, Firebase disabled, AdMob/UMP SDKs not installed) for package <code>block.bloom</code>. Optional Google Play Billing petal packs may be offered; they are processed by Google Play, not by Stripe.</p>
+    <p class="callout">Operator legal name and a dedicated privacy email are still to be completed by the publisher before Play Console Data safety finalization. Until then, use the store listing developer contact for privacy questions about the published build.</p>
+
+    <h2>What this app stores on your device</h2>
+    <p>Block Bloom stores game progress, settings, achievements, cosmetic ownership, mission/chapter receipts, and reward receipts <strong>locally on your device</strong>. No account is required. Daily challenges use your device’s UTC date. The app does not provide cloud backup; uninstalling or clearing app data can remove your progress. Your operating system’s own backup settings may copy local app data independently of the game.</p>
+
+    <h2>Advertising and analytics in this configuration</h2>
+    <ul>
+      <li>The game does <strong>not</strong> request advertisements.</li>
+      <li>Firebase is <strong>disabled</strong> and the Firebase Unity SDK is <strong>not</strong> bundled.</li>
+      <li>The Google Mobile Ads / UMP packages are <strong>not</strong> installed.</li>
+      <li>Optional <strong>local</strong> diagnostics are <strong>off by default</strong>. If you enable them in Privacy settings, they record gameplay/session events with a random local installation identifier and are retained in bounded local files (about two files of 2&nbsp;MiB each). You can disable them and delete their history in Privacy settings. Deleting diagnostics does not erase your game progress or its local identifier.</li>
+      <li>AndroidManifest metadata from the project’s privacy overlay defaults Firebase Analytics collection and advertising-ID collection flags to <strong>false</strong> when those services are present. That overlay does not itself send gameplay analytics to the developer.</li>
+    </ul>
+    <p>The game does not ask for your name, email address, precise location, contacts, or advertising identifier for its own features.</p>
+
+    <h2>Google Play purchases</h2>
+    <p>If you buy petal packs, payment is handled by <strong>Google Play Billing</strong>. Google processes the payment under Google’s terms and privacy policy. The app stores a local purchase receipt identifier and credits petals on your device after a successful purchase. Cosmetics and board styles remain petal-priced and do not change puzzle difficulty. There is no Stripe checkout for in-game unlocks.</p>
+
+    <h2>Permissions observed in the Development APK</h2>
+    <p>Inspection of a Development APK found:</p>
+    <ul>
+      <li><code>android.permission.INTERNET</code> — present on the package (commonly added by the Unity Android player). This ad-free configuration does not use AdMob or Firebase network SDKs. Whether any residual Unity/engine network activity occurs on a given device build must be verified on the <strong>final public binary</strong>.</li>
+      <li><code>android.permission.VIBRATE</code> — used for optional haptic feedback when enabled in settings.</li>
+    </ul>
+    <p>No camera, microphone, contacts, precise location, or SMS permissions were declared on that APK.</p>
+
+    <h2>Contacting support</h2>
+    <p>If you choose to contact the publisher, your email or support provider may process the information you submit, including your contact details. Please do not send sensitive information or an unredacted full save/log. Support messages are used to respond and troubleshoot. Retention for those messages follows the publisher’s support mailbox policy once a dedicated channel is published.</p>
+    <p>Privacy, terms, and support links open an external browser. These pages are static files. The host that serves them may process standard technical request information under its own privacy policy. This site does not set first-party analytics cookies.</p>
+
+    <h2>Children and audience</h2>
+    <p>The in-project audience review flags remain unset (<code>audienceReviewed</code> false). The publisher has not certified Families Program compliance on this page. Target-audience treatment for store submission is a publisher legal judgment and must be completed before a public production release that depends on those declarations.</p>
+
+    <h2>Your choices</h2>
+    <p>You can remove local game data through your operating system’s app-data controls or by uninstalling the app. This may permanently remove progress. For requests concerning support messages or any information held by the operator, use the store listing developer contact until a dedicated privacy contact is published here.</p>
+    <p>This policy will be updated when the app’s data practices change. Revised pages will keep the same URLs when republished to this site; the effective date at the top of this page will change.</p>
+
+    <h2>If advertising or Firebase is enabled later</h2>
+    <p>Replace this policy entirely. Document SDK data categories, purposes, sharing, identifiers, retention, international transfers, consent/withdrawal, and deletion contacts. UMP consent is separate from analytics opt-in. Complete Play Data safety using the final SDK versions and packaged IDs.</p>
+
+    <p class="back"><a href="index.html">← Home</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
+  </main>
+</body>
+</html>
